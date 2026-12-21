@@ -1,0 +1,20 @@
+{
+  "clinic": {
+    "name": "Example Diagnostic Clinic",
+    "pricing": "Consultation: $20 | X-Ray: $35 | CT Scan: $120 | MRI: $250",
+    "payment": "EVC Plus / Zaad / Sahal at reception or mobile transfer upon confirmation.",
+    "location": "Main Road, Open Sat-Thu 8:00 AM - 8:00 PM."
+  },
+  "travel": {
+    "name": "Example Travel Agency",
+    "pricing": "Umrah & Hajj packages, international flights, and visa assistance available.",
+    "payment": "Deposit via EVC Plus, Zaad, Sahal, or bank transfer.",
+    "location": "City Center Office, Open 9:00 AM - 6:00 PM."
+  },
+  "real_estate": {
+    "name": "Example Real Estate",
+    "pricing": "2BR Apartments from $450/mo | Villas & Commercial Spaces available.",
+    "payment": "Standard 1-month deposit via bank transfer or mobile money.",
+    "location": "Viewings scheduled daily by appointment."
+  }
+}
